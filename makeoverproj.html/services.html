@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services Section</title>
+
+<!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font: Roboto -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+<style>
+body 
+{
+            font-family: 'Roboto', sans-serif;
+            background: #e8d6e8
+        }
+
+
+/* ----------------------------------------------------------
+   NAVBAR
+----------------------------------------------------------- */
+.navbar{
+        width:100%;
+        background:#552e4d;   /* purple bg */
+        padding:15px 30px;
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+    }
+
+    /* Logo */
+    .logo{
+        height:60px;
+    }
+
+    /* Center Menu */
+    .nav-links{
+        display:flex;
+        gap:50px;
+        list-style:none;
+    }
+    .nav-links li a{
+        color:white;
+        text-decoration:none;
+        font-size:22px;
+        font-weight:600;
+    }
+
+    /* Right: Search + Profile */
+    .right-section{
+        display:flex;
+        align-items:center;
+        gap:25px;
+    }
+
+    .search-box{
+        background:#e0e0e0;
+        padding:12px 20px;
+        width:320px;
+        border-radius:25px;
+        font-size:20px;
+        border:none;
+        outline:none;
+    }
+
+    .search-icon{
+        position:relative;
+        right:60px;
+        font-size:24px;
+        color:#555;
+        pointer-events:none;
+    }
+
+    .profile-icon{
+        font-size:30px;
+        color:white;
+        cursor:pointer;
+    }
+
+    /* Responsive */
+    @media(max-width:900px){
+        .nav-links{
+            display:none; /* hide menu on small screens */
+        }
+        .search-box{
+            width:200px;
+        }
+    }
+
+
+    /* SECTION TITLE */
+    .section-title {
+        text-align: center;
+        font-size: 26px;
+        font-weight: 800;
+        margin: 25px 0;
+    }
+
+    /* SERVICE GRID */
+    .services-grid {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        padding: 10px 20px;
+    }
+
+    /* CARD */
+    .service-card {
+        background: #fff;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .service-card img {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .service-info {
+        padding: 18px 20px 28px;
+    }
+
+    .service-title {
+        font-weight: 700;
+        font-size: 18px;
+        margin-bottom: 12px;
+    }
+
+    .service-desc {
+        font-size: 14px;
+        color: #444;
+        line-height: 1.5;
+        margin-bottom: 20px;
+    }
+
+    /* BOOK NOW BUTTON */
+    .book-btn {
+        background: #6e1c55;
+        color: #fff;
+        padding: 12px 26px;
+        border: none;
+        border-radius: 6px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .book-btn:hover {
+        background: #561544;
+    }
+
+    /* RESPONSIVE GRID */
+    @media (max-width: 992px) {
+        .services-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media (max-width: 600px) {
+        .services-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    /* FOOTER */
+    footer {
+        background: #522747;
+        color: #fff;
+        margin-top: 40px;
+        padding: 40px 20px;
+    }
+
+    .footer-container {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+    }
+
+    footer h4 {
+        margin-bottom: 12px;
+        font-size: 17px;
+        font-weight: 700;
+    }
+
+    footer a {
+        display: block;
+        color: #fff;
+        font-size: 14px;
+        margin-bottom: 8px;
+        text-decoration: none;
+        opacity: 0.9;
+    }
+
+    footer a:hover {
+        opacity: 1;
+    }
+
+    .footer-bottom {
+        text-align: center;
+        margin-top: 25px;
+        font-size: 13px;
+        opacity: 0.8;
+    }
+
+    .icon {
+        margin-right: 10px;
+    }
+    
+</style>
+
+</head>
+<body>
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <!-- Logo -->
+    <img src="logo.png" class="logo">
+
+    <!-- Menu -->
+    <ul class="nav-links">
+        <li><a href="homepage.html">Home</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Portfolio</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul>
+
+    <!-- Search + Profile -->
+    <div class="right-section">
+        <input type="text" class="search-box" placeholder="Search" disabled>
+        <span class="search-icon">🔍</span>
+
+        <span class="profile-icon">👤</span>
+    </div>
+
+</nav>
+<h2 class="section-title">SERVICES</h2>
+
+<!-- ============ SERVICES GRID ============== -->
+
+<div class="services-grid">
+
+    <!-- CARD 1 -->
+    <div class="service-card">
+        <img src="brideservice.jpg" alt="">
+        <div class="service-info">
+            <div class="service-title">Bridal Makeup</div>
+            <div class="service-desc">
+                An Exceptional Bridal Makeup, Hairdressing, Outfit, And Jewellery Make You Look Stunning On Your Wedding Day.
+            </div>
+            <button class="book-btn">BOOK NOW</button>
+        </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="service-card">
+        <img src="partyservice.jpg" alt="">
+        <div class="service-info">
+            <div class="service-title">Party Makeup</div>
+            <div class="service-desc">
+                Parties Play A Significant Role In Every Woman’s Life. Let Us Make You Look Your Best For Every Celebration.
+            </div>
+            <button class="book-btn">BOOK NOW</button>
+        </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="service-card">
+        <img src="sareedrap.jpg" alt="">
+        <div class="service-info">
+            <div class="service-title">Saree Draping</div>
+            <div class="service-desc">
+                The Most Elegant And Traditional Wear. Make Every Occasion Special With Gorgeous Saree Draping Styles.
+            </div>
+            <button class="book-btn">BOOK NOW</button>
+        </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="service-card">
+        <img src="hairservice.jpg" alt="">
+        <div class="service-info">
+            <div class="service-title">Hairstyling</div>
+            <div class="service-desc">
+                From Bridal To Party Looks — Our Professional Hairstylists Help You Look Fabulous On Every Occasion.
+            </div>
+            <button class="book-btn">BOOK NOW</button>
+        </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="service-card">
+        <img src="bridelservice.jpeg" alt="">
+        <div class="service-info">
+            <div class="service-title">Bridal Makeup Family Package</div>
+            <div class="service-desc">
+                Weddings Are Beautiful Occasions — Our Family Packages Give Everyone A Gorgeous Makeover.
+            </div>
+            <button class="book-btn">BOOK NOW</button>
+        </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="service-card">
+        <img src="party2service.jpg" alt="">
+        <div class="service-info">
+            <div class="service-title">Party Makeup Bulk Package</div>
+            <div class="service-desc">
+                Group Party Makeup Made Easy For Women’s Events, Office Parties, And Family Gatherings.
+            </div>
+            <button class="book-btn">BOOK NOW</button>
+        </div>
+    </div>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+    <div class="footer-container">
+
+        <div>
+            <h4>Quick Links</h4>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Services</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div>
+            <h4>Services</h4>
+            <a href="#">Mission</a>
+            <a href="#">Integrations</a>
+            <a href="#">Features</a>
+            <a href="#">Pricing</a>
+            <a href="#">Industries</a>
+        </div>
+
+        <div>
+            <h4>Other Links</h4>
+            <a href="#">Blog</a>
+            <a href="#">Testimonials</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Refund Policy</a>
+            <a href="#">Terms of Service</a>
+        </div>
+
+        <div>
+            <h4>Contact Info</h4>
+            <p>📍 Banjara Hills, Hyderabad</p>
+            <p>📞 +91-869-011-0011</p>
+            <p>📧 bookingmyna@gmail.com</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2008–2025 Makeover Booking Service — All Rights Reserved
+    </div>
+</footer>
+
+</body>
+</html>
